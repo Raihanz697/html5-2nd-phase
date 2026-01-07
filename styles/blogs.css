@@ -1,0 +1,26 @@
+nav li {
+    list-style: none;
+    display:inline ;
+    margin-right: 70px;
+
+}
+nav li:hover{
+    background-color: aqua;
+}
+nav li a{
+    text-decoration: none;
+}
+
+figcaption{
+    text-align: center;
+    
+}
+figcaption:hover{
+    background-color: aqua;
+    
+}
+
+footer{
+    text-align: center;
+    
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitha Ghor</title>
+    <style>
+        form .basic-info label {
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+    <link rel="stylesheet" href="styles/nav.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="center.html">Center</a></li>
+                <li><a href="flex.html">Flexbox</a></li>
+                <li><a href="video.html">Video</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="auto.html">Margin auto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Jamal Mother Pitha Ghor</h2>
+        <form>
+            <fieldset class="basic-info">
+                <legend>Basic Info </legend>
+            <label for="name">Your name</label>
+            <input type="text" name="" id="name">
+
+            <label for="Email">your email</label>
+            <input type="text" name="" id="Email">
+
+            <!-- <label for="Phone Number">phone Number</label>
+            <input type="text" name="" id="Phone Number"> -->
+
+            <label for="number">Phone number</label>
+            
+            <input type="number" name="" id="number"> 
+            <!-- niser line tar ortho javascipt teke bujba -->
+                <!-- <input type="text" name="" id="number" pattern="[0-9]*" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" > -->
+            </fieldset>
+            <fieldset>
+                <legend>pitha Info</legend>
+                <input type="radio" name="pitha" id="chitoy">
+                <label for="chitoy">chitoy</label>
+
+                <input type="radio" name="pitha" id="vapa">
+                <label for="vapa">vapa</label>
+
+                <input type="radio" name="pitha" id="puri">
+                <label for="puri">Dal puri</label>
+
+            </fieldset>
+            <fieldset>
+                <legend>Vorta selection</legend>
+
+                <input type="checkbox" name="" id="alu">
+                <label for="alu">Alu vorta</label>
+
+                <input type="checkbox" name="" id="moris">      
+                <label for="moris">moris vorta</label>
+
+                <input type="checkbox" name="" id="sutki">
+                <label for="sutki">sutki vorta</label>
+
+                <input type="checkbox" name="" id="sorisha">
+                <label for="sorisha">sorisha vorta</label>
+
+            </fieldset>
+            <fieldset>
+                <legend>Extra Info</legend>
+                <textarea cols="60" rows="4" name="" id=""></textarea>
+            </fieldset>
+            <br>
+            <input type="submit" value="submit">
+            <input type="reset" value="clear">
+        </form>
+    </main>
+    <footer>
+
+    </footer>
+    
+</body>
+</html>

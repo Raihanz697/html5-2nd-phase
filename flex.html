@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex box</title>
+    <style>
+        .container div {
+            border: 2px solid tomato;
+            height: 100px;
+            width: 200px;
+            font-size: 3em;
+        }
+
+        .container {
+            display: flex;
+        }
+
+        .box-container div {
+            border: 2px solid turquoise;
+            height: 100px;
+            width: 200px;
+            font-size: 2em;
+        }
+
+        .box-container {
+            display: flex;
+        }
+
+        .user-container div {
+            border: 2px solid blueviolet;
+            height: 50px;
+            width: 20 0px;
+            font-size: 3em;
+        }
+
+        .user-container {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card-container div {
+            height: auto;
+            width: auto;
+            font-size: 4em;
+            border: 2px solid rgb(255, 0, 212);
+        }
+
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+    </style>
+    <link rel="stylesheet" href="styles/nav.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="center.html">Center</a></li>
+                <li><a href="flex.html">Flexbox</a></li>
+                <li><a href="video.html">Video</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="auto.html">Margin auto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <!-- container class to holo parent ar div holo children -->
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+    </div>
+    <!-- .box-container--emmet/tab click -->
+    <div class="box-container">
+        <!-- .box{$}*5 -->
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+    <div class="user-container">
+        <div class="user">1</div>
+        <div class="user">2</div>
+        <div class="user">3</div>
+        <div class="user">4</div>
+        <div class="user">5</div>
+        <div class="user">6</div>
+        <div class="user">7</div>
+        <div class="user">8</div>
+        <div class="user">4</div>
+        <div class="user">5</div>
+        <div class="user">6</div>
+        <div class="user">7</div>
+        <div class="user">8</div>
+        <div class="user">4</div>
+        <div class="user">5</div>
+        <div class="user">6</div>
+        <div class="user">7</div>
+        <div class="user">8</div>
+        <div class="user">4</div>
+        <div class="user">5</div>
+        <div class="user">6</div>
+        <div class="user">7</div>
+        <div class="user">8</div>
+    </div>
+
+    <div class="card-container">
+        <div class="card">card user-1</div>
+        <div class="card">card user-2</div>
+        <div class="card">card user-3</div>
+        <div class="card">card user-4</div>
+    </div>
+
+</body>
+
+</html>
